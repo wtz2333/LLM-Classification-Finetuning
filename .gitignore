@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.env
+.venv/
+venv/
+env/
+kaggle.json
+
+# Kaggle / training data
+data/
+*.zip
+
+# Model outputs and checkpoints
+runs/
+outputs/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Generated logs and submissions
+logs/
+submission*.csv
+*.outer.log
+
+# Offline wheel cache for Kaggle notebooks
+kaggle_wheels/
+*.whl
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
